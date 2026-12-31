@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Build output
+build/
+server/dist/
+.parcel-cache/
+
+# client/dist is committed — it's the pre-built React app served by Express
+
+# Runtime logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
